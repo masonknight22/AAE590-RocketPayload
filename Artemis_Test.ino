@@ -1,5 +1,6 @@
 /*
   OpenLog Artemis
+  Auth: Mason Knight, Ball Aerospace Paylaod Mission Systems
   By: Nathan Seidle and Paul Clark
   SparkFun Electronics
   Date: November 26th, 2019
